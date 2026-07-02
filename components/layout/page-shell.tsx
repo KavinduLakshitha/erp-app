@@ -1,6 +1,7 @@
 "use client";
 import * as React from "react";
 import { Bell, Search } from "lucide-react";
+import { ThemeToggle } from "@/components/theme-toggle";
 import { SidebarTrigger, SidebarMobileTrigger } from "@/components/ui/sidebar";
 import { Input } from "@/components/ui/input";
 import { cn } from "@/lib/utils";
@@ -39,6 +40,7 @@ export function PageShell({
         </div>
         <div className="ml-auto flex items-center gap-3">
           {headerMeta}
+          <ThemeToggle />
           <button className="relative flex h-9 w-9 items-center justify-center rounded-md border border-border hover:bg-accent">
             <Bell className="h-4 w-4" />
             <span className="absolute -right-1 -top-1 flex h-4 w-4 items-center justify-center rounded-full bg-destructive text-[9px] font-bold text-destructive-foreground">

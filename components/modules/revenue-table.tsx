@@ -25,16 +25,16 @@ export function RevenueTable({
       <table className="w-full">
         <thead>
           <tr className="border-b border-border">
-            <th className="pb-2.5 text-left font-mono text-[10px] uppercase tracking-widest text-muted-foreground/60">
+            <th className="pb-2.5 text-center font-mono text-xs uppercase tracking-widest text-muted-foreground/60">
               Month
             </th>
-            <th className="pb-2.5 text-right font-mono text-[10px] uppercase tracking-widest text-muted-foreground/60">
+            <th className="pb-2.5 text-right font-mono text-xs uppercase tracking-widest text-muted-foreground/60">
               Revenue
             </th>
-            <th className="pb-2.5 px-5 font-mono text-[10px] uppercase tracking-widest text-muted-foreground/60">
+            <th className="pb-2.5 px-5 font-mono text-xs uppercase tracking-widest text-muted-foreground/60">
               Trend
             </th>
-            <th className="pb-2.5 text-right font-mono text-[10px] uppercase tracking-widest text-muted-foreground/60">
+            <th className="pb-2.5 text-center font-mono text-xs uppercase tracking-widest text-muted-foreground/60">
               MoM
             </th>
           </tr>
@@ -54,7 +54,7 @@ export function RevenueTable({
                 key={d.month}
                 className="border-b border-border/40 last:border-0"
               >
-                <td className="py-3 font-figures text-xs text-muted-foreground">
+                <td className="py-3 font-figures text-xs text-center text-muted-foreground">
                   {d.month}
                 </td>
                 <td className="py-3 text-right font-figures text-sm font-medium tabular-nums">
@@ -88,7 +88,7 @@ export function RevenueTable({
                     />
                   </svg>
                 </td>
-                <td className="py-3 text-right">
+                <td className="py-3 text-center">
                   {delta !== null ? (
                     <span
                       className={cn(

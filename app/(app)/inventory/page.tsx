@@ -126,7 +126,7 @@ export default function InventoryPage() {
       }
     >
       {lowStock.length > 0 && (
-        <div className="mb-4 flex items-center gap-2 rounded-lg border border-warning/30 bg-warning/10 p-3 text-sm">
+        <div className="mb-4 flex items-center gap-2 border border-warning/30 bg-warning/10 p-3 text-sm">
           <AlertTriangle className="h-4 w-4 shrink-0 text-warning" />
           <span>{lowStock.length} item{lowStock.length !== 1 ? "s" : ""} at or below reorder level: {lowStock.map((i) => i.name).join(", ")}</span>
         </div>

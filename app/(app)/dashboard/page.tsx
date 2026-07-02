@@ -34,7 +34,7 @@ export default function DashboardPage() {
         <StatCard label="Inventory Value" value={currency(reportMetrics.assets)} icon={Boxes} delta={2.4} tone="info" />
       </div>
 
-      <div className="mt-8 grid grid-cols-1 gap-4 xl:grid-cols-3">
+      <div className="mt-5 grid grid-cols-1 gap-4 xl:grid-cols-3">
         <Card className="xl:col-span-2">
           <CardHeader className="flex flex-row items-center justify-between">
             <div>
@@ -61,7 +61,7 @@ export default function DashboardPage() {
               </div>
               <Progress value={(reportMetrics.totalPaid / reportMetrics.totalInvoiced) * 100} />
             </div>
-            <div className="flex items-center justify-between rounded-lg border border-warning/30 bg-warning/10 p-3">
+            <div className="flex items-center justify-between border border-warning/30 bg-warning/10 p-3">
               <div className="flex items-center gap-2 text-sm">
                 <AlertTriangle className="h-4 w-4 text-warning" />
                 <span>{overdue.length} overdue invoice{overdue.length !== 1 ? "s" : ""}</span>

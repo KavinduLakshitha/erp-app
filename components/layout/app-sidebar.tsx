@@ -12,7 +12,6 @@ import {
   Boxes,
   BarChart3,
   Compass,
-  Settings,
   LogOut,
 } from "lucide-react";
 import {
@@ -69,10 +68,6 @@ export function AppSidebar() {
               />
             </Link>
           ))}
-        </SidebarGroup>
-
-        <SidebarGroup label="System">
-          <SidebarMenuButton icon={Settings} label="Settings" />
         </SidebarGroup>
       </SidebarContent>
 
